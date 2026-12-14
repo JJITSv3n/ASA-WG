@@ -8,3 +8,4 @@ Key areas addressed by the benchmark include:
 * Logging and Monitoring: Implementing robust logging and monitoring to detect threats and anonymous unknown.
 * Key Management Services (KMS): Using KMS to protect encryption keys and manage cryptography.
 * Infrastructure as Code (IaC): Promoting secure configuration management through developer tools.
+###DO NOT EDIT
